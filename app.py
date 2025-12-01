@@ -9,7 +9,7 @@ import scikit_posthocs as sp
 sns.set_style("whitegrid")
 st.set_page_config(page_title="Evasão – Análises", layout="wide")
 
-# ──────────────────────────────────────────────────────────────
+# ─────────────────────────────────────────────────────────────
 # 0. Upload
 # ──────────────────────────────────────────────────────────────
 st.sidebar.title("Upload")
@@ -187,4 +187,5 @@ with tab_clust:
     sns.scatterplot(data=emb_df, x='x', y='y', hue='cluster',
                     palette='tab10', s=35, ax=ax)
     ax.set_title('UMAP – clusters'); ax.legend(bbox_to_anchor=(1,1))
+
     st.pyplot(fig) 
